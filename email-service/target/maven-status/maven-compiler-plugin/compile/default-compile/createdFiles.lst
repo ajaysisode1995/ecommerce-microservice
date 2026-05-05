@@ -1,0 +1,9 @@
+com\ecommerce\emailservice\config\AsyncConfig.class
+com\ecommerce\emailservice\EmailServiceApplication.class
+com\ecommerce\emailservice\dto\EmailRequest$EmailRequestBuilder.class
+com\ecommerce\emailservice\service\EmailEventDispatcherService.class
+com\ecommerce\emailservice\service\EmailSenderService.class
+com\ecommerce\emailservice\consumer\EmailEventConsumer.class
+com\ecommerce\emailservice\config\MailConfig.class
+com\ecommerce\emailservice\dto\EmailRequest.class
+com\ecommerce\emailservice\config\KafkaConsumerConfig.class

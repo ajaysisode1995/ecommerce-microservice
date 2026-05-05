@@ -1,0 +1,9 @@
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\controller\AnalyticsController.java
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\dto\AnalyticsDtos.java
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\repository\EventLogRepository.java
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\AnalyticsServiceApplication.java
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\consumer\AnalyticsEventConsumer.java
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\entity\DailySummary.java
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\repository\DailySummaryRepository.java
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\entity\EventLog.java
+C:\Users\ajver\my_app\ecommerce-microservices\analytics-service\src\main\java\com\ecommerce\analyticsservice\service\AnalyticsService.java

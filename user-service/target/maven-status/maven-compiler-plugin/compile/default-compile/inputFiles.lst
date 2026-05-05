@@ -1,0 +1,11 @@
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\dto\UserDtos.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\exception\GlobalExceptionHandler.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\config\JwtAuthenticationFilter.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\controller\UserController.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\event\UserEventPublisher.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\config\UserServiceConfig.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\repository\UserRepository.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\service\JwtService.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\entity\User.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\service\UserService.java
+C:\Users\ajver\my_app\ecommerce-microservices\user-service\src\main\java\com\ecommerce\userservice\UserServiceApplication.java

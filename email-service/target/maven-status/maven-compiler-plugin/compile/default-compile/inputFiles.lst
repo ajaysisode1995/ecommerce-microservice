@@ -1,0 +1,8 @@
+C:\Users\ajver\my_app\ecommerce-microservices\email-service\src\main\java\com\ecommerce\emailservice\EmailServiceApplication.java
+C:\Users\ajver\my_app\ecommerce-microservices\email-service\src\main\java\com\ecommerce\emailservice\service\EmailSenderService.java
+C:\Users\ajver\my_app\ecommerce-microservices\email-service\src\main\java\com\ecommerce\emailservice\service\EmailEventDispatcherService.java
+C:\Users\ajver\my_app\ecommerce-microservices\email-service\src\main\java\com\ecommerce\emailservice\config\MailConfig.java
+C:\Users\ajver\my_app\ecommerce-microservices\email-service\src\main\java\com\ecommerce\emailservice\config\KafkaConsumerConfig.java
+C:\Users\ajver\my_app\ecommerce-microservices\email-service\src\main\java\com\ecommerce\emailservice\config\AsyncConfig.java
+C:\Users\ajver\my_app\ecommerce-microservices\email-service\src\main\java\com\ecommerce\emailservice\consumer\EmailEventConsumer.java
+C:\Users\ajver\my_app\ecommerce-microservices\email-service\src\main\java\com\ecommerce\emailservice\dto\EmailRequest.java

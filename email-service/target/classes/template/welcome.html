@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Welcome to E-Commerce</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 30px auto; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .header { background: linear-gradient(135deg, #1a1a2e, #16213e); padding: 40px 30px; text-align: center; }
+        .header h1 { color: #fff; margin: 0; font-size: 28px; letter-spacing: 1px; }
+        .header p { color: #a0b0c8; margin: 8px 0 0; }
+        .body { padding: 40px 30px; }
+        .body h2 { color: #1a1a2e; margin-top: 0; }
+        .body p { color: #555; line-height: 1.7; }
+        .btn { display: inline-block; margin: 20px 0; padding: 14px 32px; background: #0f3460; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 15px; }
+        .footer { background: #f9f9f9; padding: 20px 30px; text-align: center; font-size: 12px; color: #999; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🛍️ E-Commerce Platform</h1>
+        <p>Your one-stop shopping destination</p>
+    </div>
+    <div class="body">
+        <h2>Welcome, <span th:text="${firstName}">User</span>! 🎉</h2>
+        <p>We're thrilled to have you on board. Your account has been created successfully.</p>
+        <p>To get started, please verify your email address by clicking the button below:</p>
+        <a th:href="${verificationLink}" class="btn">Verify My Email</a>
+        <p style="font-size:13px; color:#888;">This link expires in 24 hours. If you didn't create this account, please ignore this email.</p>
+    </div>
+    <div class="footer">
+        <p>Need help? Contact us at <a th:href="'mailto:' + ${supportEmail}" th:text="${supportEmail}" style="color:#0f3460;">support@ecommerce.com</a></p>
+        <p>&copy; 2025 E-Commerce Platform. All rights reserved.</p>
+    </div>
+</div>
+</body>
+</html>
